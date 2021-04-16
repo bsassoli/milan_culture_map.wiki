@@ -1,0 +1,1 @@
+Forms for editing venues, posting news and posting events (all available to venue managers only).
